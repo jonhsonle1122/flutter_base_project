@@ -1,0 +1,5 @@
+#include "Release.xcconfig"
+
+APP_DISPLAY_NAME=Flutter Base Staging
+PRODUCT_BUNDLE_IDENTIFIER=com.example.flutterBase.staging
+

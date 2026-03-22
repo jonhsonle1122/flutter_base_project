@@ -1,0 +1,38 @@
+{
+  "@@locale": "en",
+  "appTitle": "Flutter Product Base",
+  "homeHeadline": "Flutter Product Base",
+  "homeSubtitle": "A starter project built for long-term product delivery.",
+  "foundationsTitle": "Foundations",
+  "environmentChip": "Env: {environment}",
+  "@environmentChip": {
+    "placeholders": {
+      "environment": {
+        "type": "String"
+      }
+    }
+  },
+  "stackRiverpod": "Riverpod",
+  "stackGoRouter": "GoRouter",
+  "stackDio": "Dio",
+  "homeFooterHint": "Add new business domains under features/<feature_name>/ with data, domain and presentation kept together.",
+  "homeLoadError": "Failed to load modules: {error}",
+  "@homeLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "splashPreparing": "Preparing your app...",
+  "languageSectionTitle": "Language",
+  "languageSystem": "System",
+  "languageEnglish": "English",
+  "languageVietnamese": "Vietnamese",
+  "moduleFeatureFirstTitle": "Feature-first structure",
+  "moduleFeatureFirstDescription": "Scale by domain, not by file type.",
+  "moduleProductionDefaultsTitle": "Production defaults",
+  "moduleProductionDefaultsDescription": "Config, routing, networking, theming and storage ready.",
+  "moduleMaintainableTitle": "Easy to maintain",
+  "moduleMaintainableDescription": "Clear boundaries and low boilerplate without code generation."
+}

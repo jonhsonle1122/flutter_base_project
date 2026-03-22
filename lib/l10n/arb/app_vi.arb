@@ -1,0 +1,38 @@
+{
+  "@@locale": "vi",
+  "appTitle": "Flutter Product Base",
+  "homeHeadline": "Flutter Product Base",
+  "homeSubtitle": "Starter Flutter được dựng để phát triển sản phẩm dài hạn.",
+  "foundationsTitle": "Nền tảng",
+  "environmentChip": "Môi trường: {environment}",
+  "@environmentChip": {
+    "placeholders": {
+      "environment": {
+        "type": "String"
+      }
+    }
+  },
+  "stackRiverpod": "Riverpod",
+  "stackGoRouter": "GoRouter",
+  "stackDio": "Dio",
+  "homeFooterHint": "Thêm domain nghiệp vụ mới trong features/<feature_name>/ và giữ data, domain, presentation gần nhau.",
+  "homeLoadError": "Không tải được module: {error}",
+  "@homeLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "splashPreparing": "Đang chuẩn bị ứng dụng...",
+  "languageSectionTitle": "Ngôn ngữ",
+  "languageSystem": "Theo máy",
+  "languageEnglish": "Tiếng Anh",
+  "languageVietnamese": "Tiếng Việt",
+  "moduleFeatureFirstTitle": "Cấu trúc theo feature",
+  "moduleFeatureFirstDescription": "Mở rộng theo domain nghiệp vụ thay vì theo loại file.",
+  "moduleProductionDefaultsTitle": "Mặc định cho production",
+  "moduleProductionDefaultsDescription": "Sẵn config, điều hướng, networking, giao diện và lưu trữ.",
+  "moduleMaintainableTitle": "Dễ bảo trì",
+  "moduleMaintainableDescription": "Ranh giới rõ ràng, ít boilerplate và không phụ thuộc codegen."
+}
